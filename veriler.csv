@@ -1,0 +1,18 @@
+tarih,tur,kategori,aciklama,tutar
+2026-11-01,gelir,Satış,Günlük kasa satışı,12450.50
+2026-11-01,gider,Mal Alımı,Sebze meyve toptancı,4200.00
+2026-11-02,gelir,Satış,Günlük kasa satışı,9875.25
+2026-11-02,gider,Fatura,Elektrik faturası,1850.75
+2026-11-03,gelir,Satış,Günlük kasa satışı,abc
+2026-11-03,gider,Maaş,Kasiyer maaşı,17500.00
+2026-11-04,gelir,Satış,Günlük kasa satışı,11200.00
+2026-11-04,gider,Kira,Aylık dükkan kirası,25000.00
+04-11-2026,gelir,Satış,Tarih formatı hatalı,5000.00
+2026-11-05,gider,Mal Alımı,Süt ürünleri,
+2026-11-05,gelir,Satış,Günlük kasa satışı,10340.75
+2026-11-06,masraf,Temizlik,Bilinmeyen tür,300.00
+2026-11-06,gider,Mal Alımı,Kuru gıda,6100.00
+2026-11-07,gelir,Satış,Günlük kasa satışı,-150.00
+2026-11-07,gider,Fatura,Su faturası,620.40
+2026-12-03,gelir,satış,aksam kasasi,3500
+2026-05-13,gider,kira,5000,5000
